@@ -30,6 +30,6 @@ Python (pandas, NumPy, matplotlib), Jupyter Notebook
 StatsBomb Open Data: every match and shot from the 2015/16 Premier League, downloaded with the statsbombpy Python library.
 
 ## How to Run
-1. Install pandas and matplotlib (both included with Anaconda).
+1. Install pandas, NumPy, and matplotlib (all included with Anaconda).
 2. Put `leicester_city.ipynb`, `matches.csv`, and `shots.csv` in the same folder.
 3. Open the notebook in Jupyter and click **Run All**.
