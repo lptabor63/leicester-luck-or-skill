@@ -4,22 +4,27 @@ After barely avoiding relegation the season prior, Leicester City entered 2015/1
 
 To answer that, I used expected goals (xG), which measures the quality of each scoring chance as a value between 0 and 1. Comparing actual goals to xG shows whether a team scored (or conceded) more or less than its chances predicted.
 
+## Short answer
+Leicester were a genuinely good team, but not the best in the league, and they benefited from an unusually strong defensive season to win the title.
+
 ## Key Findings
 - **Attack:** Leicester scored 67 goals from 66.3 xG, about what their chances predicted, and their xG was the highest in the league.
 - **Defense:** They conceded 36 goals from 46.1 xG against, about 10 fewer than expected and the biggest gap in the league.
 - **Players:** Mahrez scored 17 from 12.2 xG (+4.8). Vardy scored 24 from 22.3 xG, close to expected.
 - **Overall quality:** By xG difference, Leicester ranked 5th, behind Arsenal, Tottenham, Manchester City, and Liverpool.
 - **Defense breakdown:** Leicester beat the league average in blocked shots (34.0%), opponents' shots on target (40.5%, lowest in the league), and save percentage (73.9%, 2nd).
+- **Simulation:** Across 1,000 simulated seasons based on shot quality, Leicester won the title about 9% of the time and averaged 66 points, compared with the 81 they actually earned.
 
 ## Conclusion
-Leicester were a genuinely good team that also had things go their way. Their attack fully earned its goals, but their defense conceded far fewer goals than the chances it allowed, through a mix of blocks, opponents missing, and strong goalkeeping.
+Their attack earned its goals, while their defense conceded about 10 fewer than the chances it allowed, the biggest gap in the league, through blocks, opponents missing the target, and strong goalkeeping. By xG difference they were the 5th-best team. A simulation of 1,000 seasons based on shot quality gave them only about a 9% chance of the title, and their real 81 points far exceeded the simulated average of 66. Some of that gap was likely good fortune, but some may be skill that xG cannot measure, and one season of data cannot separate the two.
 
 ## Limitations
 - The free data does not include post-shot xG, so save percentage does not account for how hard each shot was to save.
 - One season is a small sample, so it's hard to fully separate skill from random variation.
+- The simulation assumes every shot's xG is its true scoring probability for every team, so it treats any finishing or goalkeeping skill beyond xG as luck.
 
 ## Tools
-Python (pandas, matplotlib), Jupyter Notebook
+Python (pandas, NumPy, matplotlib), Jupyter Notebook
 
 ## Data
 StatsBomb Open Data: every match and shot from the 2015/16 Premier League, downloaded with the statsbombpy Python library.
